@@ -19,4 +19,6 @@
      "Les anges dans nos campagnes"
      "Il est né le divin enfant"
      "We wish you a merry Christmas"
-     "Peuple Fidèle"))
+     "Peuple Fidèle"
+     "Noel Jazz"
+     "Venez Divin Messie"))

@@ -14,7 +14,7 @@
 \bookOutputName "new_conducteur"
 
 \paper {
-  #(set-paper-size "a3" 'landscape)
+  %#(set-paper-size "a3" 'landscape)
   indent = 3\cm
   short-indent = 1.5\cm
 }

@@ -4,11 +4,11 @@ trombone = \relative do' {
   do2 si
   la2 sol4 r
   la2 sol
-  
-  \time 2/4  
+ 
+  \time 2/4
   la2
   
-  \time 4/4  
+  \time 4/4
   do2 r
   
   do4 si la sol8 la ~

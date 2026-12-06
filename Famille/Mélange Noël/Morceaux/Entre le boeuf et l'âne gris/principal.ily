@@ -1,4 +1,4 @@
-title = "Entre le Boeuf et l'Âne Gris"
+title = "Entre le boeuf et l'âne gris"
 composer = "Traditionnel"
 \include "../../Commun/reset.ily"
 

@@ -8,7 +8,7 @@ hautbois =  \relative do'' {
   \time 2/4
   do2
   
-  \time 4/4  
+  \time 4/4
   mi2 r2
   
   mi4 re do do8 do ~
@@ -55,5 +55,5 @@ hautbois =  \relative do'' {
   fa8 fa fa mi mi4 sol
   sol2 r
   
-  \bar "|."  
+  \bar "|."
 }

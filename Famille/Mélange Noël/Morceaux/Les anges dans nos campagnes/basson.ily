@@ -7,7 +7,7 @@ basson = \relative do' {
   R1
   r2 r4 sol ~
   sol4 fad fad8( mi) mi( si)
-  do4 re sol r4 \bar "||"
+  do4 re sol r4
   R1 * 6
   
   r2 sol2
@@ -17,6 +17,4 @@ basson = \relative do' {
   si8 do si la sol4 do,
   re4( sol8 si re2)
   sol,1
-  
-  \bar "|."
 }

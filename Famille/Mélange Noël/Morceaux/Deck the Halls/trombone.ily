@@ -33,6 +33,4 @@ trombone = \relative do' {
    fa4 sol lab2
    sib2 lab
    sol1 \fermata
-   
-  \bar "|."
 }

@@ -30,6 +30,4 @@ trompetteI = \relative do'' {
   sib2. lab4
   sol2 fa
   mib1 \fermata
-
-  \bar "|."
 }

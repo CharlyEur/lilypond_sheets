@@ -14,6 +14,7 @@
 
 \score {
   \staff-conductor-instruments
+  \midi {}
   \layout {
     \compressEmptyMeasures
     \context {

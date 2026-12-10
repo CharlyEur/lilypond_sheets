@@ -1,7 +1,5 @@
 trompetteI = \relative do'' {
   % p1
-  \repeat volta 2
-  {
     do8 do do4 si8 si si4
     la8 si la mi ~ mi2 \breathe
     la8 si la4 mi sol
@@ -41,19 +39,14 @@ trompetteI = \relative do'' {
     
     la4 do8 do re re do do
     lab8 lab do re ~ re2
-  }
-  \alternative{
-    {
-      r8 do4 la8 si do re4
-      do2.. r8
-    }
-    {
-      r8 do4 la8 si la sol4
-      r8 do4 la8 si la sol4
-      r8 do4 la8 si do re4
-      do1
-    }
-  }
+    
+    r8 do4 la8 si do re4
+    do2.. r8
+    
+    r8 do4 la8 si la sol4
+    r8 do4 la8 si la sol4
+    r8 do4 la8 si do re4
+    do1
   
   \bar "|."
 }

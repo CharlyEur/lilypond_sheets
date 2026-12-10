@@ -8,9 +8,11 @@ composer = "Traditionnel américain"
 
 \include "fluteI.ily"
 \include "basson.ily"
+\include "trompetteI.ily"
+\include "trombone.ily"
+\include "tuba.ily"
 \include "accords.ily"
-%trompetteI = \fluteI
-%tuba = \basson
+
 % ... un \include par instrument
 
 \include "../../Commun/pupitres.ily"

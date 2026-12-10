@@ -1,5 +1,4 @@
 basson = \relative do {
-  \partial 4
   fad8 mi
   
   re4. mi8 fad sol
@@ -25,6 +24,5 @@ basson = \relative do {
   si4 la sol
   fad2 mi4
   fad8 sol la4 si8 dod
-  re2  
-  \bar "|."
+  re2
 }

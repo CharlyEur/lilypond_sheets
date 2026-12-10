@@ -21,6 +21,4 @@ fluteI = \relative do'' {
   sol4 la si do
   si2( la)
   sol1
-  
-  \bar "|."
 }

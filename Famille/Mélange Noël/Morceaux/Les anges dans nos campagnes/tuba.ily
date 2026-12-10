@@ -16,6 +16,4 @@ tuba = \relative do' {
   si,1
   re1
   sol1
-  
-  \bar "|."
 }

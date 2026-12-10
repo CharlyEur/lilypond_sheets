@@ -20,6 +20,4 @@ trombone = \relative do' {
   re4 do si la
   sol2 do
   sol1
-  
-  \bar "|."
 }

@@ -1,6 +1,4 @@
 fluteTenor = \relative do' {
-  \repeat volta 2
-  {
     re4 sol sol sol8 si
     la8 sol fad mi re2
     si4 si8 do re4 mi8 mi
@@ -21,7 +19,4 @@ fluteTenor = \relative do' {
     la8( sol fad4) sol( la)
     sol8 fad sol la si la si4
     la4( sol) fad2
-  }
-    
-  \bar "|."
 }

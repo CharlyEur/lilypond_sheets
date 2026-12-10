@@ -1,6 +1,6 @@
 hautbois = \relative do' {
-  \partial 4 do4
-  \repeat volta 3 {
+  do4
+  
     fa8. fa16 fa4 mi
     fa8. fa16 fa4. fa8
     re8 fad sol4 do,
@@ -14,11 +14,7 @@ hautbois = \relative do' {
     fa8. fa16 fa4 mi
     fa8. fa16 fa4. fa8
     re8 fad sol4 do,
-  }
-  \alternative{
-    \volta 1,2 { mi4 fa \breathe do }
-    \volta 3 { mi4 fa2 }
-  }
   
-  \bar "|."
+    mi4 fa \breathe do
+    mi4 fa2
 }

@@ -1,7 +1,6 @@
 fluteI = \relative do' {
-  \partial 4 do4
-  \repeat volta 3
-  {
+  do4
+  
     fa8. fa16 fa4 sol
     la8. la16 la4. la8
     sol8 la sib4 mi,
@@ -15,11 +14,7 @@ fluteI = \relative do' {
     fa8. fa16 fa4 sol
     la8. la16 la4. la8
     sol8 la sib4 mi,    
-  }
-  \alternative
-  {
-    \volta 1,2 {sol4 fa \breathe do}
-    \volta 3 { sol'4 fa2}
-  }
-  \bar "|."
+  
+    sol4 fa \breathe do
+    sol'4 fa2
 }

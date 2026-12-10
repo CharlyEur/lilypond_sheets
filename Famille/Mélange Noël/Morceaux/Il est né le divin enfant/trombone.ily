@@ -16,6 +16,4 @@ trombone = \relative do {
   re1
   R1
   la4 si8 dod re2
-    
-  \bar "|."
 }

@@ -24,6 +24,4 @@ tuba = \relative do {
   si4 do re re,
   mi8( fad sol4) do8( si la4)
   sol1 ->
-  
-  \bar "|."
 }

@@ -1,6 +1,4 @@
 trombone = \relative do' {
-  \repeat volta 3
-  {
     si8 si do si si4 r8 si16 si
     si8 si do si do4 r8 sol
     
@@ -20,12 +18,7 @@ trombone = \relative do' {
     re8 si si8. do16 re4. r8
     
     sol,8 sol sol8. sol16 sol8 sol sol si
-  }
-  \alternative
-  {
-    \volta 1,2 { re8 re la do si4. r8 }
-    \volta 3 { re,8 re fad sol si2 \fermata }
-  }
-  
-  \bar "|."
+
+    re8 re la do si4. r8
+    re,8 re fad sol si2 \fermata
 }

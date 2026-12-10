@@ -1,5 +1,5 @@
 accords = \chordmode{
-  \partial 8 r8
+  r8
   do2.
   r2.
   fa2.

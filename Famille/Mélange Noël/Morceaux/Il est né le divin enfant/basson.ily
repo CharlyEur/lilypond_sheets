@@ -8,5 +8,4 @@ basson = \relative do' {
   R1
   sol2 sol4 sold
   la4 si8 dod re2
-  \bar "|."
 }

@@ -49,5 +49,4 @@ basson = \relative do {
   fa2.
   sol2. %:7
   do2.
-  \bar "|."
 }

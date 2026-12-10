@@ -4,9 +4,7 @@ basson = \relative do {
   re4_\markup { \italic simile } do si la
   sol2-> do->
   sol1->
-  
-  \bar "||"
-  
+    
   re4 re mi fad
   re4 re la2
   do4 si do re
@@ -26,6 +24,4 @@ basson = \relative do {
   sol4 sol sol fad
   mi2 sol
   re1
-  
-  \bar "|."
 }

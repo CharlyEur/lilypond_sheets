@@ -10,5 +10,6 @@ composer = "Traditional English Carol"
 \include "hautbois.ily"
 \include "trombone.ily"
 \include "basson.ily"
+fluteII = \transpose do do, \fluteI
 
 \include "../../Commun/pupitres.ily"

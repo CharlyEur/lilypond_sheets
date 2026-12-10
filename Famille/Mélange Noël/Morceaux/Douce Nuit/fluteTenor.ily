@@ -13,6 +13,4 @@ fluteTenor = \relative do' {
   mi4.( sol4) r8
   mi4 do8 si8. si16 si8
   do2.
-  
-  \bar "|."
 }

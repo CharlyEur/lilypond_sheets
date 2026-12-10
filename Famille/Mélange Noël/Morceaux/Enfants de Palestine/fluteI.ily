@@ -34,14 +34,14 @@ fluteI = \relative do''' {
   la8 la do la si4 la8 sol
   sol4 fad8 mi mi4 ~ mi8 do
   
-  \modulation
+  % modulation
     
   lab8 \p lab sib do reb reb r reb
   sib4 reb mib r4
   
   %p4
   lab,8 lab sib do reb4 reb8 reb
-  r1
+  R1
   r8 lab sib do reb reb r reb
   r2 lab8 sib do do
   
@@ -49,6 +49,4 @@ fluteI = \relative do''' {
   fa4 mib8 reb do2
   fa2 fa4 do8 do
   fa4 mib8 reb do2 \fermata
-
-  \bar "|."
 }

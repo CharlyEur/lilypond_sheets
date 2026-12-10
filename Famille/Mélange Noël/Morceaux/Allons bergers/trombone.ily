@@ -24,6 +24,4 @@ trombone = \relative do' {
   
   la4 la la si
   sol2 fad
-    
-  \bar "|."
 }

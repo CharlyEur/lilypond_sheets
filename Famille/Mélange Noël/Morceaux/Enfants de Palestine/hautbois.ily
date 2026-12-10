@@ -43,8 +43,8 @@ hautbois = \relative do'' {
   
   do,8 do mi fad sol4 mi
   mi4 re8 do mi4 ~ mi8 do
-  
-  \modulation
+
+  % modulation
   
   fa8 \f fa sol lab lab reb, r8 reb
   sol8 sol lab sib mib,4 r8 do
@@ -56,6 +56,4 @@ hautbois = \relative do'' {
   lab'4 sol8 fa fa4 r8 do'
   sib8 lab sol fa lab4 do,8 do
   lab'4 sol8 fa fa2 \fermata
-
-  \bar "|."
 }

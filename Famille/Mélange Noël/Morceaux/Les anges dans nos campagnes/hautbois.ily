@@ -22,6 +22,4 @@ hautbois = \relative do'' {
   re4 fad sol la ~
   la4 sol2 fad4
   re1
-  
-  \bar "|."
 }

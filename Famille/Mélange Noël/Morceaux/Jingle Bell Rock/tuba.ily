@@ -47,5 +47,4 @@ tuba = \relative do' {
   r8 fa4 fa8 sol sol sol4
   sol1
   
-  \bar "|."
 }

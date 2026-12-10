@@ -1,5 +1,5 @@
 tuba = \relative do {
-  \partial 8 r8
+  r8
   do2.
   do2.
   fa2.
@@ -49,5 +49,4 @@ tuba = \relative do {
   fa2.
   sol2. %:7
   do,2.
-  \bar "|."
 }

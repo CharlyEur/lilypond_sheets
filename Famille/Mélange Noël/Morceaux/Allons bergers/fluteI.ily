@@ -11,8 +11,7 @@ fluteI = \relative do' {
     
   % p2
   mi2 re
-  \repeat volta 2
-  {
+  
     re'4 re dod dod
     si4 si la2
     la4 si la sol8 fad
@@ -25,7 +24,4 @@ fluteI = \relative do' {
     si2 la
     re,4. mi8 fad4 sol
     mi2 re
-  }
-    
-  \bar "|."
 }

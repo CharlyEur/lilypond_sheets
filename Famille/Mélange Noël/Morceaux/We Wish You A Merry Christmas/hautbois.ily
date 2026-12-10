@@ -1,6 +1,6 @@
 hautbois = \relative do'' {
   % p1
-  \partial 4 r4
+  r4
   R2. * 5
   
   re4 sib sib
@@ -63,6 +63,4 @@ hautbois = \relative do'' {
   r4 re16 fa sib re r4
   r2 re4 ~
   re2.
-  
-  \bar "|."
 }

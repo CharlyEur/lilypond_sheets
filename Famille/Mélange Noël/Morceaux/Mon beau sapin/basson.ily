@@ -1,7 +1,6 @@
 basson = \relative do' {
-  \partial 4 do4
-  \repeat volta 3
-  {
+  do4
+  
     la8. la16 la4 sol
     fa8. fa16 fa4. fa8
     sib8 la sol4 do
@@ -14,11 +13,7 @@ basson = \relative do' {
     la8. la16 la4 sol
     fa8. fa16 fa4. fa8
     sib8 la sol4 do
-  }
-  \alternative{
-    \volta 1,2 { do,4 fa \breathe do }
-    \volta 3 { do4 fa2 }
-  }
-  
-  \bar "|."
+
+    do,4 fa \breathe do
+    do4 fa2
 }

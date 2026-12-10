@@ -1,6 +1,6 @@
-fluteI = \relative do' {
+fluteI = \relative do'' {
   % p1
-  \partial 4 fa4
+  fa4
   sib4 sib8 do sib la
   sol4 sol sol
   do4 do8 re do sib
@@ -62,6 +62,4 @@ fluteI = \relative do' {
   r2 fa16 sib re fa
   R2.
   sib2.
-  
-  \bar "|."
 }

@@ -18,9 +18,7 @@ fluteI = \relative do'' {
   do1
   do1 \fermata
   sol1
-  
-  \bar "||"
-  
+    
   \mesureTriolet sol8
   \mesureTriolet sol8
   \mesureTriolet sol8
@@ -57,7 +55,6 @@ fluteI = \relative do'' {
   si4 la sol mi
   mib4 la2 si4
   
-  \repeat volta 2 {    
     \mesureTriolet sol8
     \mesureTriolet sol8
     \mesureTriolet sol8
@@ -143,12 +140,9 @@ fluteI = \relative do'' {
     R1
     r8 re re re re re re4
     r4 sol2.
-  }
-  \repeat volta 2 {
+    
     si,2 ~ si8 re si4
     si4. la8 ~ la2
     si4 la sol la
     si4 sol2 la4
-  }
-  \bar "|."
 }

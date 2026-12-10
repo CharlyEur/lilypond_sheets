@@ -1,6 +1,6 @@
 trombone = \relative do {
-  \partial 4 do4
-  \repeat volta 3{
+  do4
+  
     do8. do16 do4 do
     do8. do16 do4. do8
     re8 re re4 do
@@ -13,10 +13,8 @@ trombone = \relative do {
     do8. do16 do4 do
     do8. do16 do4. do8
     re8 re re4 do
-  }
-  \alternative{
-    \volta 1,2 { sib4 la \breathe do }
-    \volta 3 { sib4 la2 }
-  }
-  \bar "|."
+  
+    sib4 la \breathe do
+    sib4 la2
+    
 }

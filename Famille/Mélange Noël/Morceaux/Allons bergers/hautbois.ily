@@ -25,6 +25,4 @@ hautbois = \relative do' {
   
   re4 dod re si
   re4 dod re2
-  
-  \bar "|."
 }

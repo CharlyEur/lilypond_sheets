@@ -1,6 +1,4 @@
 basson = \relative do' {
-  \repeat volta 3
-  {
     sol8 sol sol sol sol4 r8 sol16 sol
     sol8 sol sol sol do,4 r8 do
     
@@ -20,12 +18,7 @@ basson = \relative do' {
     sol8 sol sol8. sol16 sol4. r8
     
     do,8 do do8. do16 sol8 sol sol sol'
-  }
-  \alternative
-  {
-    \volta 1,2 { re8 re re re sol4. r8 }
-    \volta 3 { re8 re re re sol2 \fermata }
-  }
   
-  \bar "|."
+    re8 re re re sol4. r8
+    re8 re re re sol2 \fermata
 }

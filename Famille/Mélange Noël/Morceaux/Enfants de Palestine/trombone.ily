@@ -45,7 +45,7 @@ trombone = \relative do {
   la,8 mi' la do mi do si4
   do8 do, re fad sol4. r8
   
-  \modulation
+  % modulation
   
   r4 lab r sib
   r4 sib r sib
@@ -60,6 +60,4 @@ trombone = \relative do {
   reb8 reb, mib lab lab4 r
   r4 lab r lab
   reb8 reb, mib lab lab2 \fermata
-
-  \bar "|."
 }

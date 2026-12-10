@@ -13,6 +13,4 @@ hautbois = \relative do'' {
   do4. ~ do4 r8
   do4 sol8 sol8. sol16 fa8
   mi2.
-  
-  \bar "|."
 }

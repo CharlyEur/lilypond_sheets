@@ -21,9 +21,7 @@ basson = \relative do {
   si4 la sol mi
   mib4 \fermata la2 si4
   sol1
-  
-  \swing
-  
+    
   sol4 sol sol sol
   mi4 mi mi mi
   do4 do do do
@@ -61,7 +59,6 @@ basson = \relative do {
   do,8 do sol' sol do, do sol' sol
   mib8 mib do' do mib, mib do' do
   
-  \repeat volta 2 {
     sol8 sol re' re sol, sol re' re
     mi,8 mi si' si mi, mi si' si
     do,8 do sol' sol do, do sol' sol
@@ -150,14 +147,8 @@ basson = \relative do {
     r8 re' re re re re re4
     sol,8 sol re' re sol, sol re' re
   
-  }
-  \repeat volta 2
-  {
     do,8 do sol' sol do, do sol' sol
     re8 re la' la re, re la' la
     sol8 sol re' re sol, sol re' re
-    mi,8 mi si' si mi, mi si' si
-  }
-  
-  \bar "|."
+    mi,8 mi si' si mi, mi si' si    
 }

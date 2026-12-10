@@ -1,4 +1,4 @@
-basson = \relative do {
+basson = \relative do' {
   mib,2 r4 sib'4
   mib,4 sib' mib,2
   sib'2 mib,2
@@ -32,6 +32,4 @@ basson = \relative do {
   fa4 mib re2
   mib2 sib
   mib1 \fermata  
-
-  \bar "|."
 }

@@ -21,7 +21,7 @@ basson = \relative do {
   fa8 do' la'4 mi,8 si' mi4
   mib4 re r8 re sol,4
   
-  r1
+  R1
   do'8 do, re si mi si mi,4
   mi8 si' sol'4 la,8 mi' la4
   re,,8 la' mi' fad sol sol, fad4
@@ -44,7 +44,7 @@ basson = \relative do {
   la8 mi' la do mi do si4
   do8 do, re si mi re do r
   
-  \modulation
+  % modulation
   
   fa,8 do' lab'4 sib,8 fa' sib4
   mib,,8 sib' fa' sol lab lab, sol4
@@ -59,8 +59,4 @@ basson = \relative do {
   reb8 reb, mib reb fa r r4
   sib,8 fa' lab4 fa,8 do' lab'4
   reb8 reb, mib reb fa2 \fermata
-  
-  
-  
-  \bar "|."
 }

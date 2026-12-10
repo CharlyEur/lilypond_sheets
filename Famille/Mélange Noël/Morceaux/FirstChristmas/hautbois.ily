@@ -1,5 +1,4 @@
 hautbois = \relative do' {
-  \partial 4
   fad8 mi
   re4. mi8 fad sol
   la2 si8 dod
@@ -25,6 +24,4 @@ hautbois = \relative do' {
   la4 si dod
   re4 la sol
   fad2
-  
-  \bar "|."
 }

@@ -10,6 +10,4 @@ trompetteI = \relative do'' {
   sol2 sol
   
   R1 * 5
-  
-  \bar "|."
 }

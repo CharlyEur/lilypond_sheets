@@ -1,5 +1,6 @@
 staff-conductor =
 <<
+  \staffStructure
   \new ChordNames { \italianChords \set noChordSymbol = "" \harmonies }
   \new StaffGroup
   <<

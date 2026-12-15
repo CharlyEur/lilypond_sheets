@@ -40,4 +40,4 @@
 %         (map (lambda (n) (bloc-morceau "../Commun/staff-fluteI.ily" n))
 %              liste-morceaux)))
 
-#(inclure-morceaux "../Commun/staff-fluteII.ily" liste-morceaux)
+#(inclure-morceaux "../Commun/staff-fluteII.ily" liste-morceaux 'fluteII)

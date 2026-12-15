@@ -7,6 +7,6 @@ composer = "Traditionel Allemand"
 \include "fluteI.ily"
 \include "hautbois.ily"
 \include "trombone.ily"
-\include "basson.ily"
+\include "tuba.ily"
 
 \include "../../Commun/pupitres.ily"

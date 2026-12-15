@@ -11,8 +11,11 @@
 }
 " nom contenu))
 
-#(define (inclure-morceaux contenu morceaux)
+#(define (joue? entree instrument)
+   (or (not instrument) (memq instrument (cdr entree))))
+
+#(define* (inclure-morceaux contenu morceaux #:optional instrument)
    (ly:parser-include-string
     (apply string-append
-           (map (lambda (nom) (bloc-morceau contenu nom))
-                morceaux))))
+           (map (lambda (e) (bloc-morceau contenu (car e)))
+                (filter (lambda (e) (joue? e instrument)) morceaux)))))

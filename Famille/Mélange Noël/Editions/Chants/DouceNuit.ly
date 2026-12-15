@@ -3,8 +3,8 @@
 
 \bookOutputName "conducteur-douce-nuit"
 
-\include "../Morceaux/Douce Nuit/principal.ily"
-\include "../Commun/staff-conductor.ily"
+\include "../../Morceaux/Douce Nuit/principal.ily"
+\include "../../Commun/staff-conductor.ily"
 
 \header {
   title = \title

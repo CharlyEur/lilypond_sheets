@@ -1,11 +1,12 @@
 global = {
+  \revert Score.NonMusicalPaperColumn.page-break-permission
   \key sol \major
   \time 4/4
   \tempo "Andante" 4=84
   
   s1 * 19
   
-  \bar "||"
+  \bar "||" 
   \key sol \major
   \time 4/4
   \tempo "Allegro" 4=144

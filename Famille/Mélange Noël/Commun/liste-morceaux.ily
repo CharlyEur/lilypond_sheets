@@ -1,23 +1,26 @@
 #(define liste-morceaux
-  '( "FirstChristmas"
-     "Douce Nuit"
-     "Noel Blanc"
-     "Enfants de Palestine"
-     "Petit Garçon"
-     "Noël Nouvelet" 
-     "Jingle Bell Rock"
-     "Feliz Navidad"
-     "Vive le vent"
-     "Le petit renne au nez rouge"
-     "Mon beau sapin"
-     "All I Want for Christmas"
-     "Allons bergers"
-     "Minuit Chrétien"
-     "Deck the Halls"
-     "Good King Wenceslas"
-     "Les anges dans nos campagnes"
-     "Il est né le divin enfant"
-     "We wish you a merry Christmas"
-     "Peuple Fidèle"
-     "Noel Jazz"
-     "Venez Divin Messie"))
+  '( ("FirstChristmas" hautbois basson)
+     ("Douce Nuit" fluteI fluteTenor hautbois basson)
+     ("Noel Blanc"  fluteI hautbois basson)
+     ("Enfants de Palestine" fluteI hautbois basson trombone)
+     ("Petit Garçon" fluteI basson tuba)
+     ("Noël Nouvelet" fluteI fluteII fluteTenor basson)
+     ("Jingle Bell Rock" trompetteI trombone tuba basson)
+     ("Feliz Navidad" fluteI fluteII hautbois basson trombone)
+     ("Vive le vent" fluteI hautbois basson trombone)
+     ("Le petit renne au nez rouge" fluteI hautbois basson trombone accords)
+     ("Mon beau sapin" fluteI hautbois trombone)
+     ("Allons bergers" fluteI hautbois basson trombone)
+     ("Minuit Chrétien" hautbois basson tuba)
+     ("Deck the Halls" trompetteI trompetteII trombone basson)
+     ("Good King Wenceslas" trompetteI basson trombone tuba)
+     ("Les anges dans nos campagnes" fluteI hautbois basson trompetteI tuba)
+     ("Il est né le divin enfant" fluteI fluteII fluteTenor hautbois trombone tuba)
+     ("We wish you a merry Christmas" fluteI fluteII hautbois basson trombone)
+     ("Peuple Fidèle" fluteI hautbois basson trompetteI trombone)
+     ("Noel Jazz" fluteI basson trompetteI trombone tuba)
+     ("Venez Divin Messie" fluteI hautbois basson trombone)
+     ("Petit Papa Noel" fluteI hautbois basson)))
+
+
+% "All I Want for Christmas"

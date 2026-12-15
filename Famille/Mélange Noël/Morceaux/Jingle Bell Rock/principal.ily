@@ -7,6 +7,7 @@ composer = "Solmi Park & Jeanne Joachim"
 \include "trompetteI.ily"
 \include "trombone.ily"
 \include "tuba.ily"
+\include "basson.ily"
 % ... un \include par instrument
 
 \include "../../Commun/pupitres.ily"

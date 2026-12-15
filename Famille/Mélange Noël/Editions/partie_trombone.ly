@@ -17,7 +17,6 @@
 \layout {
   \context {
     \Staff
-    \RemoveEmptyStaves
     \override VerticalAxisGroup.remove-first = ##t
     \omit InstrumentName
   }
@@ -26,6 +25,7 @@
     \override BarNumber.break-visibility = #end-of-line-invisible
     barNumberVisibility = #(every-nth-bar-number-visible 5)
     \override NonMusicalPaperColumn.page-break-permission = ##f
+    skipBars = ##t
   }
 }
 
@@ -40,4 +40,4 @@
 %         (map (lambda (n) (bloc-morceau "../Commun/staff-fluteI.ily" n))
 %              liste-morceaux)))
 
-#(inclure-morceaux "../Commun/staff-trombone.ily" liste-morceaux)
+#(inclure-morceaux "../Commun/staff-trombone.ily" liste-morceaux 'trombone)

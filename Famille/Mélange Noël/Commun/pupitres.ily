@@ -116,13 +116,22 @@ staffTubainC = \new Staff \with {
   midiInstrument = "tuba"
 } << \removeWithTag #'first \global \clef bass \tuba >>
 
-staffTubainBb = \new Staff \with {
+staffTubainBbBassClef = \new Staff \with {
   instrumentName = "Tuba  (en si♭)"
   shortInstrumentName = "Tuba"
   midiInstrument = "tuba"
 } <<     
     \transposition sib
     \transpose sib do' << \removeWithTag #'first \global \clef bass \tuba >>
+  >>
+
+staffTubainBb = \new Staff \with {
+  instrumentName = "Euphonium  (en si♭)"
+  shortInstrumentName = "Euph."
+  midiInstrument = "tuba"
+} <<     
+    \transposition sib
+    \transpose sib do''' << \removeWithTag #'first \global \tuba >>
   >>
 
 %%%%%%%%%% Guitares %%%%%%%%%%%%

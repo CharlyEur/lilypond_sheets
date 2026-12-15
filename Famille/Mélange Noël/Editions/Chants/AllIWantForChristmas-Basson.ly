@@ -1,26 +1,31 @@
 \version "2.26.0"
 \language "italiano"
 
-\bookOutputName "conducteur-jingle-bell-rock"
+\bookOutputName "all-I-Want-for-Christmas-Basson"
 
-\include "../Morceaux/Jingle Bell Rock/principal.ily"
-\include "../Commun/staff-conductor.ily"
+%\paper {
+%  #(set-paper-size "a3" 'landscape)
+%  indent = 3\cm
+%  short-indent = 1.5\cm
+%}
+
+\include "../Morceaux/All I Want for Christmas/principal.ily"
+\include "../Commun/staff-basson.ily"
 
 \header {
   title = \title
-  subtitle = "Conducteur"
+  %subtitle = "Basson"
   composer = \composer
 }
 
 \score {
   \staff-conductor
   \layout {
-    \compressEmptyMeasures
     \context {
       \Staff
       \RemoveEmptyStaves
-      skipBars = ##t
       \override VerticalAxisGroup.remove-first = ##t
+      \omit InstrumentName
     }
     \context {
       \Score

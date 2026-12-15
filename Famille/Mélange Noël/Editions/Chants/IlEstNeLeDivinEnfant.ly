@@ -1,9 +1,9 @@
 \version "2.26.0"
 \language "italiano"
 
-\bookOutputName "conducteur-feliz-navidad"
+\bookOutputName "il-est-ne-le-divin-enfant"
 
-\include "../Morceaux/Feliz Navidad/principal.ily"
+\include "../Morceaux/Il est né le divin enfant/principal.ily"
 \include "../Commun/staff-conductor.ily"
 
 \header {
@@ -13,6 +13,7 @@
 }
 
 \score {
+  \midi {}
   \staff-conductor
   \layout {
     \compressEmptyMeasures

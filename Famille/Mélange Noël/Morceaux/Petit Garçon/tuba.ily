@@ -22,7 +22,7 @@ tuba = \relative do' {
   do1
   re1
   sol1
-  do,1
+  do1
   sol2 re2
   sol1
   sol1

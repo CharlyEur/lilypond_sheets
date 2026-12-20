@@ -24,9 +24,9 @@ tuba = \relative do {
   do2.
   sol'2. %:7
   sol2.
+  do,2.
   do2.
-  do2.
-  la2. %:m
+  la'2. %:m
   la2.
   mi2. %:m
   mi2.

@@ -12,7 +12,7 @@
      ("Mon beau sapin" fluteI hautbois trombone)
      ("Allons bergers" fluteI hautbois basson trombone)
      ("Minuit Chrétien" hautbois basson tuba)
-     ("Deck the Halls" trompetteI trompetteII trombone basson)
+     ("Deck the Halls" fluteI trompetteI trompetteII trombone basson tuba)
      ("Good King Wenceslas" trompetteI basson trombone tuba)
      ("Les anges dans nos campagnes" fluteI hautbois basson trompetteI tuba)
      ("Il est né le divin enfant" fluteI fluteII fluteTenor hautbois trombone tuba)

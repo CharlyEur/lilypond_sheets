@@ -1,4 +1,4 @@
-basson = \relative do' {
+tuba = \relative do' {
     sol8 sol sol sol sol4 r8 sol16 sol
     sol8 sol sol sol do,4 r8 do
     

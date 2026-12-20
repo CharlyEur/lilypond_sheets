@@ -6,8 +6,8 @@ tuba = \relative do {
   do2.
   do2.
   do2.
-  sol2. %:7
-  do2.
+  sol'2. %:7
+  do,2.
   do2.
   do2.
   do2.
@@ -22,7 +22,7 @@ tuba = \relative do {
   sol2.
   do,2.
   do2.
-  sol2. %:7
+  sol'2. %:7
   sol2.
   do2.
   do2.
@@ -30,23 +30,23 @@ tuba = \relative do {
   la2.
   mi2. %:m
   mi2.
-  re'2. %:m
+  re2. %:m
   re2.
-  la2. %:m
+  la'2. %:m
   la2.
   do2.
-  sol'2. %:7
+  sol2. %:7
   fa2.
   fa2.
   do2.
-  sol2. %:7
+  sol'2. %:7
   do2.
   do2.
   sol2. %:7
   sol2.
   do2.
   do2.
-  fa2.
+  fa,2.
   sol2. %:7
   do,2.
 }

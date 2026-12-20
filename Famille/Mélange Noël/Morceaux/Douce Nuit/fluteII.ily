@@ -1,4 +1,4 @@
-hautbois = \relative do'' {
+fluteII = \relative do'' {
   do4 do8 sol4.
   do4 do8 sol4.
   si4 ~ si16 re re4.

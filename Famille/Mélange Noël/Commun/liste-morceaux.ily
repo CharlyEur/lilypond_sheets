@@ -7,7 +7,7 @@
      ("Noël Nouvelet" fluteI fluteII fluteTenor basson)
      ("Jingle Bell Rock" trompetteI trombone tuba basson)
      ("Feliz Navidad" fluteI fluteII hautbois basson trombone)
-     ("Vive le vent" fluteI hautbois basson trombone)
+     ("Vive le vent" fluteI hautbois tuba trombone)
      ("Le petit renne au nez rouge" fluteI hautbois basson trombone accords)
      ("Mon beau sapin" fluteI hautbois trombone)
      ("Allons bergers" fluteI hautbois basson trombone)

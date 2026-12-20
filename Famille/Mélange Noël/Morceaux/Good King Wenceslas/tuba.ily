@@ -1,4 +1,4 @@
-tuba = \relative do {
+tuba = \relative do' {
   si4-. si-. do-. re-.
   mi4_\markup { \italic simile } mi fad2
   sol4 sol sol fad

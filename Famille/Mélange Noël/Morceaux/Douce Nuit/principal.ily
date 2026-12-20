@@ -8,7 +8,7 @@ composer = "Traditionnel"
 
 \include "fluteI.ily"
 \include "fluteTenor.ily"
-\include "hautbois.ily"
+\include "fluteII.ily"
 \include "basson.ily"
 % ... un \include par instrument
 

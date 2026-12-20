@@ -131,7 +131,7 @@ staffTubainBb = \new Staff \with {
   midiInstrument = "tuba"
 } <<     
     \transposition sib
-    \transpose sib do''' << \removeWithTag #'first \global \tuba >>
+    \transpose sib do'' << \removeWithTag #'first \global \tuba >>
   >>
 
 %%%%%%%%%% Guitares %%%%%%%%%%%%

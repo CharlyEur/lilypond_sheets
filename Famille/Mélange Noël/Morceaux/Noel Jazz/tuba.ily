@@ -1,4 +1,4 @@
-tuba = \relative do {
+tuba = \relative do' {
   sol2 mi
   la2 re,4 mi 8fad
   sol2 mi

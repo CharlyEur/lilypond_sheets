@@ -3,8 +3,8 @@
 
 \bookOutputName "les-anges-dans-nos-campagnes"
 
-\include "../Morceaux/Les anges dans nos campagnes/principal.ily"
-\include "../Commun/staff-conductor.ily"
+\include "../../Morceaux/Les anges dans nos campagnes/principal.ily"
+\include "../../Commun/staff-conductor.ily"
 
 \header {
   title = \title
@@ -14,6 +14,7 @@
 
 \score {
   \staff-conductor
+  \midi {}
   \layout {
     \compressEmptyMeasures
     \context {

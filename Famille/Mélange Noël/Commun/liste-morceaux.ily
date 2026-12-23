@@ -14,7 +14,7 @@
      ("Minuit Chrétien" hautbois basson tuba)
      ("Deck the Halls" fluteI trompetteI trompetteII trombone basson tuba)
      ("Good King Wenceslas" trompetteI basson trombone tuba)
-     ("Les anges dans nos campagnes" fluteI hautbois basson trompetteI tuba)
+     ("Les anges dans nos campagnes" fluteI hautbois basson trompetteI trombone tuba)
      ("Il est né le divin enfant" fluteI fluteII fluteTenor hautbois trombone tuba)
      ("We wish you a merry Christmas" fluteI fluteII hautbois basson trombone)
      ("Peuple Fidèle" fluteI hautbois basson trompetteI trombone)
